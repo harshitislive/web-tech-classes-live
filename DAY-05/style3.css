@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-color: #8f8f8f;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    width: 60%;
+    height: 60%;
+    background-color: bisque;
+    padding: 20px;
+    display: flex;
+}
+
+.sec1{
+    width: 50%;
+    height: 100%;
+    background-color: rebeccapurple;
+    padding: 10px;
+}
+
+.sec2{
+    width: 50%;
+    height: 100%;
+    background-color: red;
+}
+
+.upper{
+    height: 50%;
+    background-color: greenyellow;
+}
+.lower{
+    height: 50%;
+    background-color: aqua;
+}

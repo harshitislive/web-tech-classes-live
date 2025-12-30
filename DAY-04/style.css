@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.main {
+    width: 1000px;
+    height: 500px; 
+    border: 5px solid;  
+    background-color: rgb(175, 221, 26);
+    padding: 10px;
+}
+
+.inner{
+    background-color: palegreen;
+    height: 100%;
+    width: 80%;
+    border: 5px solid red;  
+    padding: 50PX;
+}
+
+h1{
+    text-align: justify;
+    border: 5px solid blue; 
+    padding: 10px;
+    
+}
